@@ -1,3 +1,3 @@
-Side 1
+Ecommerce Website Project
 * Side 2
 * Side 3
